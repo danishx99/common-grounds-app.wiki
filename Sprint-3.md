@@ -6,4 +6,3 @@ During Sprint 3, which ran from — 05/01/2024 to — 05/06/2024, the team maint
 The team's unwavering commitment to regular communication and documentation was a key driver of their success in Sprint 3. As the project progresses, I am confident that this process will continue to evolve and improve, further enhancing the overall project outcomes.
 
 Below is the relevant attached documentation.  
-[Sprint3_Documentation.docx](https://github.com/danishx99/common-grounds-app/files/15438756/Sprint3_Documentation.docx)
