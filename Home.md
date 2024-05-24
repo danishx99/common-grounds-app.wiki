@@ -1,7 +1,7 @@
 Welcome to the Common-Grounds wiki!
 Common-Grounds is an innovative online platform designed to streamline property management tasks for sectional title bodies corporate. Our solution aims to empower these governing entities by providing a comprehensive suite of features tailored to their specific needs, ensuring efficient administration and transparent communication with residents.
 
-**Key Features:**
+### **Key Features:**
 
 1. **User Management:**
      - Easily manage entry/exit of residents
@@ -30,7 +30,7 @@ Common-Grounds is an innovative online platform designed to streamline property 
 
 With this powerful solution, sectional title bodies corporate can streamline their operations, enhance communication, and maintain transparency, fostering a harmonious community environment for all stakeholders.
 
-## Trello
+## [Trello](https://trello.com/b/MGyIM9by)
 
 In managing the development of Common Grounds, we relied heavily on Trello, a popular project management tool known for its visual and user-friendly interface. Trello's features proved instrumental in keeping our team organized, tasks on track, and communication flowing smoothly.
 
@@ -44,6 +44,8 @@ In managing the development of Common Grounds, we relied heavily on Trello, a po
 
 By integrating Trello into our project management approach, we were able to deliver Common Grounds on time and within budget. Trello's collaborative features and visual organization helped us stay organized, track progress, and communicate effectively, ultimately contributing to the project's success.
 
+***
+
 [Proposed Software Stack](https://github.com/danishx99/property-management-app/wiki/Proposed-Software-Stack)
 
 [Requirements Analysis Document](https://github.com/danishx99/property-management-app/wiki/Requirements-Analysis-Document)
@@ -54,7 +56,7 @@ By integrating Trello into our project management approach, we were able to deli
 
 [User Stories and UATs](https://github.com/danishx99/property-management-app/wiki/User-Stories-and-UATs)
 
-Sprints:
+### Sprints:
 
 [Sprint 1](https://github.com/danishx99/property-management-app/wiki/Sprint-1)
 
