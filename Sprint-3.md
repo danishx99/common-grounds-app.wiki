@@ -4,3 +4,5 @@ In Sprint 3, the project team employed a well-organized project management appro
 During Sprint 3, which ran from — 05/01/2024 to — 05/06/2024, the team maintained a high level of engagement and productivity through a well-organized project management approach. This included daily Scrum meetings held via Discord, ensuring clear communication and focus throughout the sprint.
 
 The team's unwavering commitment to regular communication and documentation was a key driver of their success in Sprint 3. As the project progresses, I am confident that this process will continue to evolve and improve, further enhancing the overall project outcomes.
+
+Below is the relevant attached documentation.  
