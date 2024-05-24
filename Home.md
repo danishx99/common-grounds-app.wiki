@@ -1,7 +1,7 @@
 Welcome to the Common-Grounds wiki!
 Common-Grounds is an innovative online platform designed to streamline property management tasks for sectional title bodies corporate. Our solution aims to empower these governing entities by providing a comprehensive suite of features tailored to their specific needs, ensuring efficient administration and transparent communication with residents.
 
-### **Key Features:**
+## **Key Features:**
 
 1. **User Management:**
      - Easily manage entry/exit of residents
@@ -56,7 +56,7 @@ By integrating Trello into our project management approach, we were able to deli
 
 [User Stories and UATs](https://github.com/danishx99/property-management-app/wiki/User-Stories-and-UATs)
 
-### Sprints:
+## Sprints:
 
 [Sprint 1](https://github.com/danishx99/property-management-app/wiki/Sprint-1)
 
