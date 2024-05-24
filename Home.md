@@ -43,3 +43,23 @@ In managing the development of Common Grounds, we relied heavily on Trello, a po
 * **Transparency and Visibility:** Trello's intuitive interface provided clear project visibility. We could monitor progress through customizable boards, allowing stakeholders to see key metrics and make informed decisions if needed.
 
 By integrating Trello into our project management approach, we were able to deliver Common Grounds on time and within budget. Trello's collaborative features and visual organization helped us stay organized, track progress, and communicate effectively, ultimately contributing to the project's success.
+
+[Proposed Software Stack](https://github.com/danishx99/property-management-app/wiki/Proposed-Software-Stack)
+
+[Requirements Analysis Document](https://github.com/danishx99/property-management-app/wiki/Requirements-Analysis-Document)
+
+[Use Case Diagram](https://github.com/danishx99/property-management-app/wiki/Use-Case-Diagram)
+
+[Product Requirements](https://github.com/danishx99/property-management-app/wiki/Product-Requirements)
+
+[User Stories and UATs](https://github.com/danishx99/property-management-app/wiki/User-Stories-and-UATs)
+
+Sprints:
+
+[Sprint 1](https://github.com/danishx99/property-management-app/wiki/Sprint-1)
+
+[Sprint 2](https://github.com/danishx99/property-management-app/wiki/Sprint-2)
+
+[Sprint 3](https://github.com/danishx99/property-management-app/wiki/Sprint-3)
+
+[Sprint 4](https://github.com/danishx99/property-management-app/wiki/Sprint-4)
