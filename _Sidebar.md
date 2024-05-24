@@ -1,5 +1,7 @@
 # Common-Grounds wiki
 
+- [Home](https://github.com/danishx99/property-management-app/wiki)
+
 - [Proposed Software Stack](https://github.com/danishx99/property-management-app/wiki/Proposed-Software-Stack)
 
 - [Requirements Analysis Document](https://github.com/danishx99/property-management-app/wiki/Requirements-Analysis-Document)
