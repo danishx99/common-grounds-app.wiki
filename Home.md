@@ -46,22 +46,22 @@ By integrating Trello into our project management approach, we were able to deli
 
 ***
 
-[Proposed Software Stack](https://github.com/danishx99/property-management-app/wiki/Proposed-Software-Stack)
+[Proposed Software Stack](https://github.com/danishx99/common-grounds-app/wiki/Proposed-Software-Stack)
 
-[Requirements Analysis Document](https://github.com/danishx99/property-management-app/wiki/Requirements-Analysis-Document)
+[Requirements Analysis Document](https://github.com/danishx99/common-grounds-app/wiki/Requirements-Analysis-Document)
 
-[Use Case Diagram](https://github.com/danishx99/property-management-app/wiki/Use-Case-Diagram)
+[Use Case Diagram](https://github.com/danishx99/common-grounds-app/wiki/Use-Case-Diagram)
 
-[Product Requirements](https://github.com/danishx99/property-management-app/wiki/Product-Requirements)
+[Product Requirements](https://github.com/danishx99/common-grounds-app/wiki/Product-Requirements)
 
-[User Stories and UATs](https://github.com/danishx99/property-management-app/wiki/User-Stories-and-UATs)
+[User Stories and UATs](https://github.com/danishx99/common-grounds-app/wiki/User-Stories-and-UATs)
 
 ## Sprints:
 
-[Sprint 1](https://github.com/danishx99/property-management-app/wiki/Sprint-1)
+[Sprint 1](https://github.com/danishx99/common-grounds-app/wiki/Sprint-1)
 
-[Sprint 2](https://github.com/danishx99/property-management-app/wiki/Sprint-2)
+[Sprint 2](https://github.com/danishx99/common-grounds-app/wiki/Sprint-2)
 
-[Sprint 3](https://github.com/danishx99/property-management-app/wiki/Sprint-3)
+[Sprint 3](https://github.com/danishx99/common-grounds-app/wiki/Sprint-3)
 
-[Sprint 4](https://github.com/danishx99/property-management-app/wiki/Sprint-4)
+[Sprint 4](https://github.com/danishx99/common-grounds-app/wiki/Sprint-4)
