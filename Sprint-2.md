@@ -7,4 +7,6 @@ The Sprint 2 review meeting involved demonstrating the implemented visitor passw
 > During the Sprint 2 retrospective, the team reflected on the sprint, identifying areas for improvement and agreeing on action items for Sprint 3. These included improving testing coverage and automated testing, enhancing documentation for complex features and edge cases, optimizing code for better performance and scalability, and continuously gathering client feedback and refining requirements.
 The team's commitment to regular communication, documentation, and incorporating feedback was instrumental in their success during Sprint 2. As the project progresses, this structured approach will continue to evolve and improve, further enhancing the overall project outcomes.
 
+Below is the attached relevant documentation. 
+
 [Sprint2_Documentation.docx](https://github.com/danishx99/common-grounds-app/files/15443923/Sprint2_Documentation.docx)
