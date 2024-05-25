@@ -11,5 +11,7 @@ The Sprint 1 review meeting involved demonstrating the implemented account creat
 > During the Sprint 1 retrospective, the team reflected on the sprint, identifying areas for improvement and agreeing on action items for Sprint 2. These included improving code documentation and commenting practices, implementing a more rigorous code review process, enhancing communication and knowledge sharing within the team, and continuously refining and grooming the backlog based on client feedback and evolving requirements.
 The team's adherence to regular communication, documentation, and incorporating feedback played a crucial role in their success during Sprint 1. As the project progressed to Sprint 2, this structured approach continued to evolve and improve, further enhancing the overall project outcomes.
 
+Below is the attached relevant documentation. 
+
 [Sprint1_Documentation.docx](https://github.com/danishx99/common-grounds-app/files/15443814/Sprint1_Documentation.docx)
 
