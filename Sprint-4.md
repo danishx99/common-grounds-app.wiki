@@ -5,4 +5,5 @@
 > The team's unwavering commitment to regular communication and documentation was a key driver of their success in Sprint 4. As the project progresses, I am confident that this process will continue to evolve and improve, further enhancing the overall project outcomes.
 
 Below is the attached relevant documentation.
-[Sprint4_Documentation.docx](https://github.com/danishx99/common-grounds-app/files/15444784/Sprint4_Documentation.docx)
+
+[Sprint4_Documentation.docx](https://github.com/danishx99/common-grounds-app/files/15444790/Sprint4_Documentation.docx)
