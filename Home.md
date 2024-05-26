@@ -4,17 +4,17 @@ Notably, Common-Grounds boasts a fully responsive design, ensuring a seamless ex
 
 Names + Student Numbers:
 
-Thendo Ravhengani(2597651)
+Thendo Ravhengani (2597651)
 
-Dan Tshimanga(2558912)
+Dan Tshimanga (2558912)
 
-Danish Saleem(2544233)
+Danish Saleem (2544233)
 
-Khaalid Tyer(2576429)
+Khaalid Tyer (2576429)
 
-Mhd Qais Alsaleh(2458487)
+Mhd Qais Alsaleh (2458487)
 
-Delano Martin(2615475)
+Delano Martin (2615475)
 
 ## **Key Features:**
 
