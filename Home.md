@@ -1,5 +1,6 @@
 Welcome to the Common-Grounds wiki!
 Common-Grounds is an innovative online platform designed to streamline property management tasks for sectional title bodies corporate. Our solution aims to empower these governing entities by providing a comprehensive suite of features tailored to their specific needs, ensuring efficient administration and transparent communication with residents.
+Notably, Common-Grounds boasts a fully responsive design, ensuring a seamless experience across various devices and screen sizes.
 
 ## **Key Features:**
 
