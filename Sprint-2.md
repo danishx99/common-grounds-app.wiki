@@ -9,4 +9,5 @@ The team's commitment to regular communication, documentation, and incorporating
 
 Below is the attached relevant documentation. 
 
-[Sprint2_Documentation.docx](https://github.com/danishx99/common-grounds-app/files/15443923/Sprint2_Documentation.docx)
+[Sprint2_Documentation.docx](https://github.com/danishx99/common-grounds-app/files/15446202/Sprint2_Documentation.docx)
+
