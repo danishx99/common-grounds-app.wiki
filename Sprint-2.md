@@ -11,3 +11,4 @@ Below is the attached relevant documentation.
 
 [Sprint2_Documentation.docx](https://github.com/danishx99/common-grounds-app/files/15446202/Sprint2_Documentation.docx)
 
+[Sprint 2 User Stories and UATs](https://github.com/danishx99/common-grounds-app/wiki/User-Stories-and-UATs#sprint-2-7-user-stories-and-uat)
