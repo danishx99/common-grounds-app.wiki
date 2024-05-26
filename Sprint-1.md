@@ -13,5 +13,6 @@ The team's adherence to regular communication, documentation, and incorporating 
 
 Below is the attached relevant documentation. 
 
-[Sprint1_Documentation.docx](https://github.com/danishx99/common-grounds-app/files/15443814/Sprint1_Documentation.docx)
+[Sprint1_Documentation.docx](https://github.com/danishx99/common-grounds-app/files/15446209/Sprint1_Documentation.docx)
 
+[Sprint 1 User Stories and UATs](https://github.com/danishx99/common-grounds-app/wiki/User-Stories-and-UATs#sprint-1-4-user-stories-and-uat)
