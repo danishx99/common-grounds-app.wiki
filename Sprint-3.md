@@ -6,4 +6,7 @@
 > The team's unwavering commitment to regular communication and documentation was a key driver of their success in Sprint 3. As the project progresses, I am confident that this process will continue to evolve and improve, further enhancing the overall project outcomes.
 
 Below is the attached relevant documentation.  
+
 [Sprint3_Documentation.docx](https://github.com/danishx99/common-grounds-app/files/15440397/Sprint3_Documentation.docx)
+
+[Sprint 3 User Stories and UATs](https://github.com/danishx99/common-grounds-app/wiki/User-Stories-and-UATs#sprint-3-7-user-stories-and-uat)
