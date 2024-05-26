@@ -7,7 +7,6 @@
 
 Below is the attached relevant documentation.  
 
-
-[Sprint3_Documentation (2).docx](https://github.com/danishx99/common-grounds-app/files/15447154/Sprint3_Documentation.2.docx)
+[Sprint3_Documentation.docx](https://github.com/danishx99/common-grounds-app/files/15448592/Sprint3_Documentation.docx)
 
 [Sprint 3 User Stories and UATs](https://github.com/danishx99/common-grounds-app/wiki/User-Stories-and-UATs#sprint-3-7-user-stories-and-uat)
