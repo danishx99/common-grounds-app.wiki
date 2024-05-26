@@ -2,6 +2,14 @@ Welcome to the Common-Grounds wiki!
 Common-Grounds is an innovative online platform designed to streamline property management tasks for sectional title bodies corporate. Our solution aims to empower these governing entities by providing a comprehensive suite of features tailored to their specific needs, ensuring efficient administration and transparent communication with residents.
 Notably, Common-Grounds boasts a fully responsive design, ensuring a seamless experience across various devices and screen sizes.
 
+Names + Student Numbers:
+Thendo Ravhengani(2597651)
+Dan Tshimanga(2558912)
+Danish Saleem(2544233)
+Khaalid Tyer(2576429)
+Mhd Qais Alsaleh(2458487)
+Delano Martin(2615475)
+
 ## **Key Features:**
 
 1. **User Management:**
